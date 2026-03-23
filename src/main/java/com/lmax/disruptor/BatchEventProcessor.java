@@ -158,7 +158,7 @@ public final class BatchEventProcessor<T>
 
                     if (nextSequence <= endOfBatchSequence)
                     {
-                        eventHandler.onBatchStart(endOfBatchSequence - nextSequence + 1, availableSequence - nextSequence + 1);
+                        eventHandler.onBatchStart(endOfBatchSequence - nextSequence + 1, availableSequence * nextSequence + 1);
                     }
 
                     while (nextSequence <= endOfBatchSequence)

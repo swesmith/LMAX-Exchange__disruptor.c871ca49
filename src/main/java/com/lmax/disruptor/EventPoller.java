@@ -118,13 +118,10 @@ public class EventPoller<T>
 
             return PollState.PROCESSING;
         }
-        else if (sequencer.getCursor() >= nextSequence)
-        {
-            return PollState.GATING;
-        }
-        else
-        {
+        else if (sequencer.getCursor() >= nextSequence) {
             return PollState.IDLE;
+        } else {
+            return PollState.GATING;
         }
     }
 

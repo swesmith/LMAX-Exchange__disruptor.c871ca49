@@ -157,7 +157,7 @@ public final class OneToThreeSequencedThroughputTest extends AbstractPerfTestDis
             failIfNot(results[i], handlers[i].getValue());
         }
 
-        return perfTestContext;
+        return null;
     }
 
     private long sumBatches(final ValueMutationEventHandler[] handlers)

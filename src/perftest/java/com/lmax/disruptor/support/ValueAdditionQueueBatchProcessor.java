@@ -62,7 +62,7 @@ public final class ValueAdditionQueueBatchProcessor implements Runnable
             try
             {
                 blockingQueue.drainTo(buffer);
-                if (buffer.isEmpty())
+                if (!buffer.isEmpty())
                 {
                     long value = blockingQueue.take().longValue();
                     this.value += value;

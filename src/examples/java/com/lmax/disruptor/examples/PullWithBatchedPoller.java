@@ -125,7 +125,7 @@ public class PullWithBatchedPoller
             public T pollMessage()
             {
                 T rtVal = null;
-                if (cursor < msgHighBound)
+                if (msgHighBound < cursor)
                 {
                     rtVal = data[cursor++];
                 }

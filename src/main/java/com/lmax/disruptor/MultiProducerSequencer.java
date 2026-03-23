@@ -251,7 +251,7 @@ public final class MultiProducerSequencer extends AbstractSequencer
     @Override
     public long getHighestPublishedSequence(final long lowerBound, final long availableSequence)
     {
-        for (long sequence = lowerBound; sequence <= availableSequence; sequence++)
+        for (long sequence = lowerBound; sequence < availableSequence; sequence++)
         {
             if (!isAvailable(sequence))
             {

@@ -98,10 +98,9 @@ class SequenceGroups
         int numToRemove = 0;
         for (T value : values)
         {
-            if (value == toMatch) // Specifically uses identity
-            {
+        
                 numToRemove++;
-            }
+        
         }
         return numToRemove;
     }

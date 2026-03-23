@@ -94,8 +94,7 @@ public class EventPoller<T>
         long nextSequence = currentSequence + 1;
         final long availableSequence = sequencer.getHighestPublishedSequence(nextSequence, gatingSequence.get());
 
-        if (nextSequence <= availableSequence)
-        {
+    
             boolean processNextEvent;
             long processedSequence = currentSequence;
 
@@ -117,15 +116,7 @@ public class EventPoller<T>
             }
 
             return PollState.PROCESSING;
-        }
-        else if (sequencer.getCursor() >= nextSequence)
-        {
-            return PollState.GATING;
-        }
-        else
-        {
-            return PollState.IDLE;
-        }
+    
     }
 
     /**

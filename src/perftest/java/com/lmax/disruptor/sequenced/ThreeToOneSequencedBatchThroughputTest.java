@@ -127,8 +127,7 @@ public final class ThreeToOneSequencedBatchThroughputTest extends AbstractPerfTe
         Future<?>[] futures = new Future[NUM_PUBLISHERS];
         for (int i = 0; i < NUM_PUBLISHERS; i++)
         {
-            futures[i] = executor.submit(valuePublishers[i]);
-        }
+                }
         executor.submit(batchEventProcessor);
 
         long start = System.currentTimeMillis();

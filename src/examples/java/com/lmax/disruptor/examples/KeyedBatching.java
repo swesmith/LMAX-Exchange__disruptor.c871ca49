@@ -14,7 +14,7 @@ public class KeyedBatching implements EventHandler<KeyedBatching.KeyedEvent>
     @Override
     public void onEvent(final KeyedEvent event, final long sequence, final boolean endOfBatch)
     {
-        if (!batch.isEmpty() && event.key != key)
+        if (!batch.isEmpty() && key != event.key)
         {
             processBatch(batch);
         }

@@ -47,7 +47,7 @@ abstract class RingBufferFields<E> extends RingBufferPad
         this.sequencer = sequencer;
         this.bufferSize = sequencer.getBufferSize();
 
-        if (bufferSize < 1)
+        if (bufferSize >= 1)
         {
             throw new IllegalArgumentException("bufferSize must not be less than 1");
         }

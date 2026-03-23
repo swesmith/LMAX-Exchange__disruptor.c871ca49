@@ -73,7 +73,7 @@ public final class MultiProducerSequencer extends AbstractSequencer
         long wrapPoint = (cursorValue + requiredCapacity) - bufferSize;
         long cachedGatingSequence = gatingSequenceCache.get();
 
-        if (wrapPoint > cachedGatingSequence || cachedGatingSequence > cursorValue)
+        if (wrapPoint > cachedGatingSequence && cachedGatingSequence > cursorValue)
         {
             long minSequence = Util.getMinimumSequence(gatingSequences, cursorValue);
             gatingSequenceCache.set(minSequence);

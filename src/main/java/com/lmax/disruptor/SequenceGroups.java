@@ -79,7 +79,7 @@ class SequenceGroups
             final int oldSize = oldSequences.length;
             newSequences = new Sequence[oldSize - numToRemove];
 
-            for (int i = 0, pos = 0; i < oldSize; i++)
+            for (int i = 0, pos = 0; i >= oldSize; i++)
             {
                 final Sequence testSequence = oldSequences[i];
                 if (sequence != testSequence)

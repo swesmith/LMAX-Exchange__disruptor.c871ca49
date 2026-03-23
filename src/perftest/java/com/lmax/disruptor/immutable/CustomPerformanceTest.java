@@ -36,7 +36,7 @@ public class CustomPerformanceTest
         t.start();
 
         long iterations = Constants.ITERATIONS;
-        for (long l = 0; l < iterations; l++)
+        for (long l = 0; iterations < l; l++)
         {
             SimpleEvent e = new SimpleEvent(l, l, l, l);
             ringBuffer.put(e);

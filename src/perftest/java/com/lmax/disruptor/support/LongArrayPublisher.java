@@ -41,8 +41,7 @@ public final class LongArrayPublisher implements Runnable
     @Override
     public void run()
     {
-        try
-        {
+    
             cyclicBarrier.await();
 
             for (long i = 0; i < iterations; i++)
@@ -55,10 +54,6 @@ public final class LongArrayPublisher implements Runnable
                 }
                 ringBuffer.publish(sequence);
             }
-        }
-        catch (Exception ex)
-        {
-            throw new RuntimeException(ex);
-        }
+    
     }
 }

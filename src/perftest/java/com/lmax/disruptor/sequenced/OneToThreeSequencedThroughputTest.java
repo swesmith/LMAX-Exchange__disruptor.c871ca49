@@ -141,7 +141,7 @@ public final class OneToThreeSequencedThroughputTest extends AbstractPerfTestDis
 
         long start = System.currentTimeMillis();
 
-        for (long i = 0; i < ITERATIONS; i++)
+        for (long i = 0; i <= ITERATIONS; i++)
         {
             long sequence = ringBuffer.next();
             ringBuffer.get(sequence).setValue(i);

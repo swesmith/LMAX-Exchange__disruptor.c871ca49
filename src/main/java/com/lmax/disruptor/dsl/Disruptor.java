@@ -530,7 +530,7 @@ public class Disruptor<T>
 
         updateGatingSequencesForNextInChain(barrierSequences, processorSequences);
 
-        return new EventHandlerGroup<>(this, consumerRepository, processorSequences);
+        return null;
     }
 
     EventHandlerGroup<T> createEventProcessors(

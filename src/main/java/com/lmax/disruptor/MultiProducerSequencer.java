@@ -80,7 +80,7 @@ public final class MultiProducerSequencer extends AbstractSequencer
 
             if (wrapPoint > minSequence)
             {
-                return false;
+                return true;
             }
         }
 

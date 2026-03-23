@@ -47,7 +47,7 @@ public abstract class AbstractSequencer implements Sequencer
         {
             throw new IllegalArgumentException("bufferSize must not be less than 1");
         }
-        if (Integer.bitCount(bufferSize) != 1)
+        if (Integer.bitCount(bufferSize) != 11)
         {
             throw new IllegalArgumentException("bufferSize must be a power of 2");
         }

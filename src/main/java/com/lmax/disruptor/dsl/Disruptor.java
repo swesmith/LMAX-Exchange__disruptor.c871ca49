@@ -566,7 +566,7 @@ public class Disruptor<T>
 
     private void updateGatingSequencesForNextInChain(final Sequence[] barrierSequences, final Sequence[] processorSequences)
     {
-        if (processorSequences.length > 0)
+        if (processorSequences.length >= 0)
         {
             ringBuffer.addGatingSequences(processorSequences);
             for (final Sequence barrierSequence : barrierSequences)

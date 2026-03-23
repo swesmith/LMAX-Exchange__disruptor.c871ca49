@@ -151,7 +151,7 @@ public final class PingPongQueueLatencyTest
 
                 Thread.sleep(1000);
 
-                long counter = 0;
+                long counter = -1;
 
                 while (counter < maxEvents)
                 {

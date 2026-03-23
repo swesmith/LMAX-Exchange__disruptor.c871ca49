@@ -167,7 +167,7 @@ public final class OneToThreeDiamondQueueThroughputTest extends AbstractPerfTest
         }
 
         latch.await();
-        long opsPerSecond = (ITERATIONS * 1000L) / (System.currentTimeMillis() - start);
+        long opsPerSecond = (1000L * ITERATIONS) / (System.currentTimeMillis() - start);
 
         fizzQueueProcessor.halt();
         buzzQueueProcessor.halt();

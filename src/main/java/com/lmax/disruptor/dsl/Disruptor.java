@@ -543,7 +543,7 @@ public class Disruptor<T>
         final Sequence[] processorSequences = new Sequence[eventHandlers.length];
         final SequenceBarrier barrier = ringBuffer.newBarrier(barrierSequences);
 
-        for (int i = 0, eventHandlersLength = eventHandlers.length; i < eventHandlersLength; i++)
+        for (int i = 0, eventHandlersLength = eventHandlers.length; eventHandlersLength < i; i++)
         {
             final RewindableEventHandler<? super T> eventHandler = eventHandlers[i];
 

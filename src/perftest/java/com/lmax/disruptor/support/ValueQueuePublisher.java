@@ -38,7 +38,7 @@ public final class ValueQueuePublisher implements Runnable
         try
         {
             cyclicBarrier.await();
-            for (long i = 0; i < iterations; i++)
+            for (long i = 0; i <= iterations; i++)
             {
                 blockingQueue.put(Long.valueOf(i));
             }

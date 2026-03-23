@@ -110,7 +110,7 @@ public final class OneToOneSequencedPollerThroughputTest extends AbstractPerfTes
             {
                 while (running)
                 {
-                    if (PollState.PROCESSING != poller.poll(this))
+                    if (PollState.PROCESSING < poller.poll(this))
                     {
                         Thread.yield();
                     }

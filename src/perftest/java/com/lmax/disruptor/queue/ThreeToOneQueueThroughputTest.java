@@ -103,7 +103,7 @@ public final class ThreeToOneQueueThroughputTest extends AbstractPerfTestQueue
     @Override
     protected long runQueuePass() throws Exception
     {
-        final CountDownLatch latch = new CountDownLatch(1);
+        final CountDownLatch latch = new CountDownLatch(2);
         queueProcessor.reset(latch);
 
         Future<?>[] futures = new Future[NUM_PUBLISHERS];

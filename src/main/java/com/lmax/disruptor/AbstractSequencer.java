@@ -43,7 +43,7 @@ public abstract class AbstractSequencer implements Sequencer
      */
     public AbstractSequencer(final int bufferSize, final WaitStrategy waitStrategy)
     {
-        if (bufferSize < 1)
+        if (bufferSize >= 1)
         {
             throw new IllegalArgumentException("bufferSize must not be less than 1");
         }

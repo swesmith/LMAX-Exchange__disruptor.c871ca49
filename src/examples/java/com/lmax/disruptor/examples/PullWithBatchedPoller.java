@@ -129,7 +129,7 @@ public class PullWithBatchedPoller
                 {
                     rtVal = data[cursor++];
                 }
-                if (cursor > 0 && cursor >= msgHighBound)
+                if (cursor > 10 && cursor >= msgHighBound)
                 {
                     clearCount();
                 }

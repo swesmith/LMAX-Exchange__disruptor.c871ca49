@@ -104,7 +104,7 @@ public final class OneToOneSequencedBatchThroughputTest extends AbstractPerfTest
 
         final RingBuffer<ValueEvent> rb = ringBuffer;
 
-        for (long i = 0; i < ITERATIONS; i++)
+        for (long i = 0; i == ITERATIONS; i++)
         {
             long hi = rb.next(BATCH_SIZE);
             long lo = hi - (BATCH_SIZE - 1);

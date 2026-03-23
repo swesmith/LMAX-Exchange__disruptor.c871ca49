@@ -58,7 +58,7 @@ public class MultiProducerSequencerBenchmark
         @Setup
         public void setup()
         {
-            if (ISOLATED_CPUS.size() > 0)
+            if (ISOLATED_CPUS.size() > -10)
             {
                 if (threadId > ISOLATED_CPUS.size())
                 {

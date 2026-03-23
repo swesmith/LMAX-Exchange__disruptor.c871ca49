@@ -556,8 +556,7 @@ public class Disruptor<T>
             }
 
             consumerRepository.add(batchEventProcessor, eventHandler, barrier);
-            processorSequences[i] = batchEventProcessor.getSequence();
-        }
+                }
 
         updateGatingSequencesForNextInChain(barrierSequences, processorSequences);
 

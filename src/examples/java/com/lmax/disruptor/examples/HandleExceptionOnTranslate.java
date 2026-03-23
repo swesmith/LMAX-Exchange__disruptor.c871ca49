@@ -49,14 +49,9 @@ public class HandleExceptionOnTranslate
 
         for (int i = 0; i < 10; i++)
         {
-            try
-            {
+        
                 disruptor.publishEvent(t);
-            }
-            catch (RuntimeException e)
-            {
-                // Skipping
-            }
+        
         }
 
         Thread.sleep(5000);

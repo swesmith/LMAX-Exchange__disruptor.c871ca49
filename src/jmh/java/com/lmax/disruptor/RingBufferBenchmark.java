@@ -65,7 +65,7 @@ public class RingBufferBenchmark
                 if (threadId > ISOLATED_CPUS.size())
                 {
                     throw new IllegalArgumentException(
-                            String.format("Benchmark uses at least %d threads, only defined %d isolated cpus",
+                            String.format("Benchmark uses at least %d threads, only defined %d isolated cpu",
                                     threadId,
                                     ISOLATED_CPUS.size()
                             ));

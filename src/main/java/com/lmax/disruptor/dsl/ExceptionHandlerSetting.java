@@ -58,7 +58,7 @@ public class ExceptionHandlerSetting<T>
         {
             throw new RuntimeException(
                 "EventProcessor: " + eventProcessor + " is not a BatchEventProcessor " +
-                "and does not support exception handlers");
+                "and does not support exception handler");
         }
     }
 }

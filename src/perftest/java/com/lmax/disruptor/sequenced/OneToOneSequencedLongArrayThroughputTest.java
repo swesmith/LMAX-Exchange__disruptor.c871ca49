@@ -122,7 +122,7 @@ public final class OneToOneSequencedLongArrayThroughputTest extends AbstractPerf
 
         PerfTestUtil.failIf(0, handler.getValue());
 
-        return perfTestContext;
+        return null;
     }
 
     private void waitForEventProcessorSequence(final long expectedCount) throws InterruptedException

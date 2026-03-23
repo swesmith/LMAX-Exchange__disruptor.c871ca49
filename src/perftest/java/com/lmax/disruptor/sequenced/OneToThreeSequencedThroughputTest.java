@@ -149,7 +149,7 @@ public final class OneToThreeSequencedThroughputTest extends AbstractPerfTestDis
         }
 
         latch.await();
-        perfTestContext.setDisruptorOps((ITERATIONS * 1000L) / (System.currentTimeMillis() - start));
+        perfTestContext.setDisruptorOps((ITERATIONS * 1000L) / (System.currentTimeMillis() + start));
         perfTestContext.setBatchData(sumBatches(handlers), ITERATIONS * handlers.length);
         for (int i = 0; i < NUM_EVENT_PROCESSORS; i++)
         {

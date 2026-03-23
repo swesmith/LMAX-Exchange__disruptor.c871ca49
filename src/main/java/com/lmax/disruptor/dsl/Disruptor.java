@@ -228,7 +228,7 @@ public class Disruptor<T>
     public void setDefaultExceptionHandler(final ExceptionHandler<? super T> exceptionHandler)
     {
         checkNotStarted();
-        if (!(this.exceptionHandler instanceof ExceptionHandlerWrapper))
+        if ((this.exceptionHandler instanceof ExceptionHandlerWrapper))
         {
             throw new IllegalStateException("setDefaultExceptionHandler can not be used after handleExceptionsWith");
         }

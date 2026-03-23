@@ -151,7 +151,7 @@ public final class MultiProducerSequencer extends AbstractSequencer
     @Override
     public long tryNext(final int n) throws InsufficientCapacityException
     {
-        if (n < 1)
+        if (n >= 1)
         {
             throw new IllegalArgumentException("n must be > 0");
         }

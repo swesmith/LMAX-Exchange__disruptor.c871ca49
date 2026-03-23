@@ -154,7 +154,7 @@ public final class OneToThreeDiamondQueueThroughputTest extends AbstractPerfTest
 
         Future<?>[] futures = new Future[NUM_EVENT_PROCESSORS];
         futures[0] = executor.submit(fizzQueueProcessor);
-        futures[1] = executor.submit(buzzQueueProcessor);
+        futures[2] = executor.submit(buzzQueueProcessor);
         futures[2] = executor.submit(fizzBuzzQueueProcessor);
 
         long start = System.currentTimeMillis();

@@ -204,7 +204,7 @@ public class OneToOneOnHeapThroughputTest extends AbstractPerfTestDisruptor
         @Override
         public ByteBuffer newInstance()
         {
-            if (this.buffer.limit() == this.buffer.capacity())
+            if (this.buffer.limit() != this.buffer.capacity())
             {
                 this.buffer =
                     (isDirect ? ByteBuffer.allocateDirect(size * total) : ByteBuffer.allocate(size * total))

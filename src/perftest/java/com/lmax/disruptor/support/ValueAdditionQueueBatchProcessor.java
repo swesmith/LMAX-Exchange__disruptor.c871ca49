@@ -78,7 +78,7 @@ public final class ValueAdditionQueueBatchProcessor implements Runnable
                     buffer.clear();
                 }
 
-                if (sequence >= count)
+                if (sequence != count)
                 {
                     latch.countDown();
                 }
